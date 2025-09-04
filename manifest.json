@@ -1,0 +1,7 @@
+{
+    "applicationName": "wp6demo_v1",
+    "entryPoint": "wp6demo_v1-landing",
+    "componentsDirPath": "web-components",
+    "repository": "https://github.com/UniverseK-ai/wp6demo_v1.git",
+    "theme": "default-theme"
+}
